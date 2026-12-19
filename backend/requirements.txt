@@ -1,0 +1,50 @@
+# ==========================================
+# ASTRA AI — Backend Dependencies
+# ==========================================
+
+# FastAPI application
+fastapi
+uvicorn[standard]
+
+# Database — MySQL
+sqlalchemy
+pymysql
+alembic
+
+# Environment and configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# File uploads
+python-multipart
+
+# Authentication and security
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==3.2.2
+
+# Email validation
+email-validator
+
+# HTTP requests and asynchronous networking
+requests
+httpx
+aiohttp
+
+# Image processing — disease detection
+Pillow
+numpy
+
+# Machine learning — install compatible PyTorch separately if needed
+torch
+torchvision
+scikit-learn
+
+# Data processing and 
+pandas
+scipy
+xgboost
+lightgbm
+pytest
+pytest-asyncio
