@@ -141,28 +141,51 @@ ASTRA AI follows a frontend-backend architecture in which the frontend communica
 ## 📸 Application Gallery
 
 Showcase the actual ASTRA AI application below.
-<img width="1895" height="947" alt="Screenshot 2026-12-19 183424" src="https://github.com/user-attachments/assets/227613ce-b1e1-49d5-8110-79afbe3d6c59" />
-<img width="1896" height="968" alt="Screenshot 2026-12-19 183400" src="https://github.com/user-attachments/assets/f0e5e488-ddce-4d83-bdbe-06390e165a17" />
-<img width="1912" height="968" alt="Screenshot 2026-12-19 183158" src="https://github.com/user-attachments/assets/f875fd26-2a2a-4577-90ce-80aafb1d5c07" />
-<img width="1907" height="967" alt="Screenshot 2026-12-19 183117" src="https://github.com/user-attachments/assets/630e2307-1520-476d-8e0f-5b5f11a4f30b" />
-<img width="1895" height="962" alt="Screenshot 2026-12-19 182953" src="https://github.com/user-attachments/assets/78df76e7-2485-43c9-b4c6-cd7ee8075077" />
-<img width="1893" height="966" alt="Screenshot 2026-12-19 182825" src="https://github.com/user-attachments/assets/1e307755-c520-47a0-bd4e-63aaa0629f7c" />
-<img width="1885" height="965" alt="Screenshot 2026-12-19 182756" src="https://github.com/user-attachments/assets/6111a90b-350a-47c4-9860-3efad36438ee" />
-<img width="1877" height="968" alt="Screenshot 2026-12-19 182649" src="https://github.com/user-attachments/assets/e42ead2c-1a99-4615-8fc1-b7a9335bc983" />
-<img width="1910" height="975" alt="Screenshot 2026-12-19 182432" src="https://github.com/user-attachments/assets/6a6238b5-771d-46ac-a2b9-7a90248c3e98" />
-<img width="1907" height="903" alt="Screenshot 2026-12-19 184250" src="https://github.com/user-attachments/assets/8c05f734-c3b8-4fb4-be32-7d000c24db6a" />
-<img width="1917" height="905" alt="Screenshot 2026-12-19 184132" src="https://github.com/user-attachments/assets/bdb6b248-5168-49d6-95b8-a2a24fb46bd7" />
-<img width="1913" height="907" alt="Screenshot 2026-12-19 184105" src="https://github.com/user-attachments/assets/d429cf6c-6dcf-419c-8868-6a0ce5c451b1" />
-<img width="1916" height="903" alt="Screenshot 2026-12-19 184049" src="https://github.com/user-attachments/assets/d74aa51f-3cd9-439e-8d13-292523886e2c" />
-<img width="1907" height="907" alt="Screenshot 2026-12-19 184025" src="https://github.com/user-attachments/assets/2a0c3020-3507-4407-b0f2-cf1d9f9ff11a" />
-<img width="1917" height="915" alt="Screenshot 2026-12-19 183954" src="https://github.com/user-attachments/assets/75f9fc72-c5ef-4aba-908c-385c1c29fba0" />
-<img width="1907" height="887" alt="Screenshot 2026-12-19 183917" src="https://github.com/user-attachments/assets/e6c44b9f-c330-4c52-b993-1919ea0f06f2" />
-<img width="1888" height="850" alt="Screenshot 2026-12-19 183855" src="https://github.com/user-attachments/assets/dcad6b2b-b818-4914-942d-07223175e6e8" />
-<img width="1911" height="892" alt="Screenshot 2026-12-19 183819" src="https://github.com/user-attachments/assets/f980f954-b4a8-4d87-a510-9dfaa48551e8" />
-<img width="1907" height="900" alt="Screenshot 2026-12-19 183707" src="https://github.com/user-attachments/assets/000e3944-e161-4268-9a5b-7982fb6efdfb" />
-<img width="1890" height="902" alt="Screenshot 2026-12-19 183615" src="https://github.com/user-attachments/assets/4f19409b-782e-43a5-b1df-7507c4ae5860" />
-<img width="1913" height="912" alt="Screenshot 2026-12-19 183544" src="https://github.com/user-attachments/assets/56b0ad52-8798-4b9a-9d05-c94980efe5be" />
-<img width="1897" height="912" alt="Screenshot 2026-12-19 183516" src="https://github.com/user-attachments/assets/67f93821-219a-47ef-b549-9caf5df164e6" />
+<img width="1907" height="903" alt="Screenshot 2026-12-19 184250" src="https://github.com/user-attachments/assets/945fc535-b8e3-4291-889d-2332c30e23c9" />
+
+<img width="1917" height="905" alt="Screenshot 2026-12-19 184132" src="https://github.com/user-attachments/assets/15bbc90a-03b0-4d66-bfae-03053530bb71" />
+
+<img width="1913" height="907" alt="Screenshot 2026-12-19 184105" src="https://github.com/user-attachments/assets/d82837ab-989e-4560-a14f-6fc07f19b2be" />
+
+<img width="1916" height="903" alt="Screenshot 2026-12-19 184049" src="https://github.com/user-attachments/assets/4556603c-b427-4943-9a69-84e84e02ce07" />
+
+<img width="1907" height="907" alt="Screenshot 2026-12-19 184025" src="https://github.com/user-attachments/assets/f10a3272-4cf4-4e94-a629-be44c0a9c75e" />
+
+<img width="1917" height="915" alt="Screenshot 2026-12-19 183954" src="https://github.com/user-attachments/assets/c3c69497-28ad-4749-804f-85263cb22142" />
+
+<img width="1907" height="887" alt="Screenshot 2026-12-19 183917" src="https://github.com/user-attachments/assets/793094c7-68f3-45da-84a0-0f1409fe97b8" />
+
+<img width="1888" height="850" alt="Screenshot 2026-12-19 183855" src="https://github.com/user-attachments/assets/3810df36-2fb8-4dcc-a409-a5479adabe2c" />
+
+<img width="1911" height="892" alt="Screenshot 2026-12-19 183819" src="https://github.com/user-attachments/assets/a0b51090-d17d-4e28-8809-bb45e8191807" />
+
+<img width="1907" height="900" alt="Screenshot 2026-12-19 183707" src="https://github.com/user-attachments/assets/96866ff4-fad0-4846-accd-9f6497525dc7" />
+
+<img width="1890" height="902" alt="Screenshot 2026-12-19 183615" src="https://github.com/user-attachments/assets/ec57a7dd-5a47-410d-980a-e116f246703c" />
+
+<img width="1913" height="912" alt="Screenshot 2026-12-19 183544" src="https://github.com/user-attachments/assets/d879ba00-7159-48f0-8153-f1554631fa56" />
+
+<img width="1897" height="912" alt="Screenshot 2026-12-19 183516" src="https://github.com/user-attachments/assets/671bd071-27c2-4982-9432-00b3b3353f78" />
+
+<img width="1895" height="947" alt="Screenshot 2026-12-19 183424" src="https://github.com/user-attachments/assets/4c2259ec-0f52-4f43-9241-8a437327e70f" />
+
+<img width="1896" height="968" alt="Screenshot 2026-12-19 183400" src="https://github.com/user-attachments/assets/0cf23e3b-6c02-4b55-8b40-07af8931e553" />
+
+<img width="1912" height="968" alt="Screenshot 2026-12-19 183158" src="https://github.com/user-attachments/assets/c942aef9-3085-4265-be91-ed3ab97dd5bb" />
+
+<img width="1907" height="967" alt="Screenshot 2026-12-19 183117" src="https://github.com/user-attachments/assets/d2630095-5e3e-45d2-8ce0-a729a1943997" />
+
+<img width="1895" height="962" alt="Screenshot 2026-12-19 182953" src="https://github.com/user-attachments/assets/dcecd92d-f38a-49cc-9e2f-87a8d5ec6c9f" />
+
+<img width="1893" height="966" alt="Screenshot 2026-12-19 182825" src="https://github.com/user-attachments/assets/e508e74e-188d-4208-8e91-a40c0fd38cdb" />
+
+<img width="1885" height="965" alt="Screenshot 2026-12-19 182756" src="https://github.com/user-attachments/assets/0c33261a-acea-428f-a086-56bfd51254f2" />
+
+<img width="1877" height="968" alt="Screenshot 2026-12-19 182649" src="https://github.com/user-attachments/assets/25eacd29-74d3-47e7-b3cb-6552516253de" />
+
+<img width="1910" height="975" alt="Screenshot 2026-12-19 182432" src="https://github.com/user-attachments/assets/193b8959-7bc5-4c6a-b13e-18e95e316729" />
+
+
 
 
 ## 🚀 Future Enhancements
