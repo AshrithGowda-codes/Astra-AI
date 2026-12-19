@@ -49,7 +49,6 @@ ASTRA AI addresses these challenges by bringing intelligent agricultural service
 - Supports the project's target crops.
 - Provides disease-related information and agricultural guidance.
 
-<img width="1895" height="962" alt="Screenshot 2026-12-19 182953" src="https://github.com/user-attachments/assets/ae2de1c5-62ca-492f-83b9-573efa1d90a9" />
 
 ### 2. AI-Powered Crop Advisory
 - Provides agricultural guidance and recommendations.
@@ -62,8 +61,6 @@ ASTRA AI addresses these challenges by bringing intelligent agricultural service
 - Integrates market data sources.
 - Helps farmers understand market conditions.
 
-<img width="1907" height="967" alt="Screenshot 2026-12-19 183117" src="https://github.com/user-attachments/assets/f0392fdc-a0f6-4a7b-90fa-42aad163fdc6" />
-
 
 ### 4. Weather Information
 - Provides weather information for agricultural planning.
@@ -73,13 +70,11 @@ ASTRA AI addresses these challenges by bringing intelligent agricultural service
 - Enables farmers to create agricultural product listings.
 - Allows buyers to browse available agricultural products.
 - Supports buyer enquiries and marketplace interactions.
-<img width="1896" height="968" alt="Screenshot 2026-12-19 183400" src="https://github.com/user-attachments/assets/69a7c8a6-b05b-4e0c-a1c3-86507670fa04" />
-
 
 ### 6. Government Agricultural Schemes
 - Provides information about agricultural government schemes.
 - Helps farmers discover relevant agricultural support programmes.
-<img width="1890" height="902" alt="Screenshot 2026-12-19 183615" src="https://github.com/user-attachments/assets/9359dfca-f13e-420a-8b45-dd6ca501d8d2" />
+
 
 ### 7. User Authentication and Profiles
 - User registration and login.
